@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luis Medina - IT Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; background: #f5f7fa; }
+    .container { max-width: 1200px; margin: 0 auto; background: white; }
+    .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px 40px; text-align: center; }
+    .header h1 { font-size: 2.5em; margin-bottom: 10px; }
+    .header .subtitle { font-size: 1.1em; opacity: 0.9; }
+    .nav-tabs { background: #2c3e50; display: flex; flex-wrap: wrap; position: sticky; top: 0; z-index: 100; }
+    .nav-tab { color: white; padding: 12px 15px; cursor: pointer; border: none; background: transparent; font-size: 0.9em; }
+    .nav-tab:hover { background: #34495e; }
+    .nav-tab.active { background: #667eea; }
+    .content { padding: 40px; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    h2 { color: #667eea; font-size: 2em; margin-bottom: 20px; border-bottom: 3px solid #667eea; padding-bottom: 10px; }
+    h3 { color: #764ba2; font-size: 1.5em; margin-top: 30px; margin-bottom: 15px; }
+    .info-box { background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #667eea; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    table th { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 15px; text-align: left; }
+    table td { padding: 12px 15px; border-bottom: 1px solid #dee2e6; }
+    table tr:hover { background: #f8f9fa; }
+    .callout { background: #e7f3ff; border-left: 4px solid #2196F3; padding: 20px; margin: 20px 0; }
+    .callout.success { background: #d4edda; border-left-color: #28a745; }
+    .callout.warning { background: #fff3cd; border-left-color: #ffc107; }
+    .footer { background: #2c3e50; color: white; padding: 30px; text-align: center; margin-top: 40px; }
+    ul { margin-left: 20px; margin-top: 10px; }
+    ul li { margin-bottom: 8px; }
+    .goal-box { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin: 20px 0; text-align: center; }
+    .goal-number { font-size: 3em; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>💼 Luis Medina</h1>
+      <div class="subtitle">IT Support Specialist | Job Search Portfolio</div>
+    </div>
+    
+    <div class="nav-tabs">
+      <button class="nav-tab active" onclick="showTab('overview')">Overview</button>
+      <button class="nav-tab" onclick="showTab('scope')">Scope</button>
+      <button class="nav-tab" onclick="showTab('stakeholders')">Stakeholders</button>
+      <button class="nav-tab" onclick="showTab('budget')">Budget</button>
+      <button class="nav-tab" onclick="showTab('methodology')">Methodology</button>
+      <button class="nav-tab" onclick="showTab('tools')">Tools</button>
+      <button class="nav-tab" onclick="showTab('status')">Status Reports</button>
+      <button class="nav-tab" onclick="showTab('progress')">Progress</button>
+      <button class="nav-tab" onclick="showTab('star')">STAR Stories</button>
+      <button class="nav-tab" onclick="showTab('interviews')">Interviews</button>
+      <button class="nav-tab" onclick="showTab('eq')">EQ Activities</button>
+      <button class="nav-tab" onclick="showTab('closure')">Closure</button>
+      <button class="nav-tab" onclick="showTab('experience')">Experience</button>
+    </div>
+    
+    <div class="content">
+      <div id="overview" class="tab-content active">
+        <h2>Project Overview</h2>
+        <div class="info-box">
+          <p><strong>Project Manager:</strong> Luis Medina</p>
+          <p><strong>Last Updated:</strong> December 9, 2025</p>
+        </div>
+        
+        <div class="goal-box">
+          <h3 style="color: white; margin: 0 0 15px 0;">🎯 Measurable Goal</h3>
+          <p>Apply to at least</p>
+          <div class="goal-number">5</div>
+          <p>IT jobs by Week 14</p>
+          <p style="margin-top: 15px; font-size: 1.2em;"><strong>✅ ACHIEVED: 9 applications (160%)</strong></p>
+        </div>
+        
+        <h3>🎯 Vision</h3>
+        <p>Launch a rewarding career in IT support where I can apply technical, communication, and problem-solving skills.</p>
+        
+        <h3>💼 Mission</h3>
+        <p>Actively pursue IT Support opportunities through professional branding, consistent applications, networking, and interview readiness.</p>
+      </div>
+
+      <div id="scope" class="tab-content">
+        <h2>📋 Scope Document</h2>
+        <h3>✅ In Scope (8 MVP Items)</h3>
+        <ul>
+          <li>Professional Resume & 3 Cover Letter Templates</li>
+          <li>Online Portfolio Website (14 tabs)</li>
+          <li>Job Application Tracker (9 applications submitted)</li>
+          <li>LinkedIn Profile Optimization (10+ connections)</li>
+          <li>5 STAR Stories from Cal State LA Experience</li>
+          <li>Interview Preparation Materials</li>
+          <li>Weekly Progress Tracking (900 min total)</li>
+          <li>Complete EQ Activities (91.8% score)</li>
+        </ul>
+        
+        <h3>🗺️ Roadmap (Next 6 Months)</h3>
+        <ul>
+          <li>CompTIA A+ Certification</li>
+          <li>Mock Interview Sessions</li>
+          <li>Expanded Networking Strategy</li>
+          <li>Advanced Job Search Tools</li>
+          <li>Follow-Up & Relationship Management</li>
+        </ul>
+        
+        <h3>❌ Out of Scope</h3>
+        <ul>
+          <li>Advanced Certifications (CCNA, AWS, CISSP)</li>
+          <li>Software Development Career Pivot</li>
+          <li>Full-Time Employment During Semester</li>
+          <li>Custom Application Software Development</li>
+          <li>Relocation Planning</li>
+          <li>Salary Negotiation (before offers)</li>
+        </ul>
+      </div>
+
+      <div id="stakeholders" class="tab-content">
+        <h2>👥 Stakeholder Register</h2>
+        <table>
+          <thead>
+            <tr><th>Stakeholder</th><th>Power</th><th>Interest</th><th>Strategy</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Luis Medina (Self)</td><td>High</td><td>High</td><td>Manage Closely</td></tr>
+            <tr><td>Professor Espinosa</td><td>High</td><td>High</td><td>Manage Closely</td></tr>
+            <tr><td>Recruiters</td><td>High</td><td>Medium</td><td>Keep Satisfied</td></tr>
+            <tr><td>Career Services</td><td>Medium</td><td>High</td><td>Keep Informed</td></tr>
+            <tr><td>Cal State LA Supervisors</td><td>Medium</td><td>Medium</td><td>Keep Informed</td></tr>
+            <tr><td>Interview Subjects</td><td>Low</td><td>High</td><td>Keep Informed</td></tr>
+            <tr><td>Classmates</td><td>Low</td><td>Medium</td><td>Monitor</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="budget" class="tab-content">
+        <h2>💰 Budget</h2>
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Estimated</th><th>Actual</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Resume Printing</td><td>$50</td><td>$0</td><td>Digital only</td></tr>
+            <tr><td>LinkedIn Premium</td><td>$90</td><td>$0</td><td>Free sufficient</td></tr>
+            <tr><td>Interview Travel</td><td>$100</td><td>$0</td><td>No interviews yet</td></tr>
+            <tr><td>Professional Attire</td><td>$150</td><td>$0</td><td>Existing wardrobe</td></tr>
+            <tr><td>CompTIA Materials</td><td>$75</td><td>$0</td><td>Post-semester</td></tr>
+            <tr><td>Website Hosting</td><td>$0</td><td>$0</td><td>Free tier</td></tr>
+            <tr style="font-weight: bold;"><td>TOTAL</td><td>$465</td><td>$0</td><td>100% under budget</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="methodology" class="tab-content">
+        <h2>🔄 Methodology</h2>
+        <div class="info-box">
+          <p><strong>Approach:</strong> Iterative/Agile</p>
+          <p><strong>Rationale:</strong> Job searching requires continuous feedback and adaptation</p>
+        </div>
+        
+        <h3>Weekly Cycle</h3>
+        <ol>
+          <li><strong>Plan:</strong> Research 2-3 companies</li>
+          <li><strong>Prepare:</strong> Customize materials</li>
+          <li><strong>Execute:</strong> Submit applications</li>
+          <li><strong>Review:</strong> Analyze metrics</li>
+          <li><strong>Adapt:</strong> Refine approach</li>
+        </ol>
+      </div>
+
+      <div id="tools" class="tab-content">
+        <h2>🛠️ Tools</h2>
+        <table>
+          <thead>
+            <tr><th>Tool</th><th>Purpose</th><th>Cost</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Tiiny.site</td><td>Portfolio Hosting</td><td>Free</td></tr>
+            <tr><td>Google Sheets</td><td>Application Tracking</td><td>Free</td></tr>
+            <tr><td>Microsoft Word</td><td>Resume/Cover Letters</td><td>Free (school)</td></tr>
+            <tr><td>LinkedIn</td><td>Networking</td><td>Free</td></tr>
+            <tr><td>Cal State LA Email</td><td>Professional Communication</td><td>Free</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="status" class="tab-content">
+        <h2>📊 Status Reports</h2>
+        <table>
+          <thead>
+            <tr><th>Week</th><th>Health</th><th>Time</th><th>Milestone</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Week 10</td><td>🟡 Transition</td><td>150 min</td><td>Project pivot</td></tr>
+            <tr><td>Week 11</td><td>🟡 Prep</td><td>165 min</td><td>Website redesign</td></tr>
+            <tr><td>Week 12</td><td>🟢 On Track</td><td>180 min</td><td>First 2 apps</td></tr>
+            <tr><td>Week 13</td><td>🟢 Strong</td><td>195 min</td><td>6 apps + interviews</td></tr>
+            <tr><td>Week 14</td><td>🟢 On Track</td><td>210 min</td><td>9 apps total</td></tr>
+            <tr style="font-weight: bold;"><td colspan="2">TOTAL</td><td>900 min</td><td>Avg: 180 min/week</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="progress" class="tab-content">
+        <h2>📈 Progress Tracking</h2>
+        <div class="info-box">
+          <p><strong>Goal:</strong> 5 applications by Week 14</p>
+          <p><strong>Achieved:</strong> 9 applications (160%)</p>
+          <p><strong>Timeframe:</strong> Weeks 10-16 (Oct 28 - Dec 9, 2025)</p>
+        </div>
+        
+        <table>
+          <thead>
+            <tr><th>Company</th><th>Position</th><th>Date</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>LA 2028 Olympics</strong></td>
+              <td>Technology Intern</td>
+              <td>Nov 28, 2025</td>
+              <td>Support LA 2028 Olympics technology department. Opportunity to contribute to historic global event. Emphasized bilingual skills and efficiency focus.</td>
+            </tr>
+            <tr>
+              <td><strong>Natural History Museums LA</strong></td>
+              <td>Guest & Member Associate I</td>
+              <td>Nov 25, 2025</td>
+              <td>Combine IT support background with 9+ years guest services experience. Support museum technology and guest engagement at high-traffic cultural institution.</td>
+            </tr>
+            <tr>
+              <td><strong>Milestone Technologies</strong></td>
+              <td>IT Helpdesk Technician</td>
+              <td>Nov 22, 2025</td>
+              <td>Cloud environment support in Fremont, CA. Focus on modernizing technology infrastructure. Highlighted Cal State LA experience with SCCM and troubleshooting.</td>
+            </tr>
+            <tr>
+              <td><strong>Alliance College-Ready Schools</strong></td>
+              <td>IT School Site Support Tech</td>
+              <td>Nov 20, 2025</td>
+              <td>Education technology support role. Strong alignment with Cal State LA experience. Emphasized bilingual skills and education sector background supporting students and faculty.</td>
+            </tr>
+            <tr>
+              <td><strong>LAUSD</strong></td>
+              <td>IT Support Technician</td>
+              <td>Nov 18, 2025</td>
+              <td>Second largest school district in nation (575K students, 1,190 schools). $30-36/hr. Perfect match for education IT support experience. Continuous recruitment.</td>
+            </tr>
+            <tr>
+              <td><strong>Children's Hospital LA</strong></td>
+              <td>Service Desk Analyst I</td>
+              <td>Nov 15, 2025</td>
+              <td>Healthcare IT support and service desk operations. Emphasized troubleshooting skills and high-stakes environment experience from projector/Creston crisis incident.</td>
+            </tr>
+            <tr>
+              <td><strong>Keck Medicine USC</strong></td>
+              <td>Desktop Support Technician</td>
+              <td>Nov 12, 2025</td>
+              <td>Medical center desktop support for clinics and hospitals. Highlighted SCCM imaging experience, hardware repair skills, and crisis management from Cal State LA.</td>
+            </tr>
+            <tr>
+              <td><strong>SoundCloud</strong></td>
+              <td>Part-Time IT Support</td>
+              <td>Nov 5, 2025</td>
+              <td>Part-time (20-25 hrs/week, $35/hr). On-site LA office support. macOS/Windows, conference room systems (Zoom Rooms), Google Workspace. Creative industry environment.</td>
+            </tr>
+            <tr>
+              <td><strong>Panda Express</strong></td>
+              <td>Help Desk Associate</td>
+              <td>Nov 1, 2025</td>
+              <td>Corporate help desk support in Rosemead, CA. Submitted through online application with screening questions. Awaiting recruiter contact. Fast-paced corporate environment.</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <h3>Application Timeline</h3>
+        <div class="callout">
+          <ul>
+            <li><strong>Week 10 (Oct 28 - Nov 3):</strong> Project planning and preparation phase</li>
+            <li><strong>Week 11 (Nov 4-10):</strong> Website development, scope document, market research</li>
+            <li><strong>Week 12 (Nov 11-17):</strong> First 2 applications submitted (Panda Express, SoundCloud)</li>
+            <li><strong>Week 13 (Nov 18-24):</strong> 5 applications submitted (LAUSD, Alliance, Milestone, Natural History, LA 2028)</li>
+            <li><strong>Week 14 (Nov 25 - Dec 1):</strong> 2 applications submitted (Keck Medicine, Children's Hospital)</li>
+            <li><strong>Week 15-16 (Dec 2-9):</strong> Charter completion, closure documentation, follow-up planning</li>
+          </ul>
+        </div>
+        
+        <h3>Application Strategy Insights</h3>
+        <div class="callout success">
+          <p><strong>What worked well:</strong></p>
+          <ul>
+            <li><strong>Customization:</strong> Each application tailored with relevant STAR stories and specific company research</li>
+            <li><strong>Diverse sectors:</strong> Applied across education, healthcare, corporate, entertainment, and nonprofit sectors</li>
+            <li><strong>Direct applications:</strong> Prioritized company career portals over third-party job boards</li>
+            <li><strong>Geographic focus:</strong> All positions in Los Angeles area for realistic commute</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="star" class="tab-content">
+        <h2>⭐ STAR Stories</h2>
+        <p><strong>5 Complete Stories from Cal State LA IT Experience:</strong></p>
+        
+        <div class="callout success">
+          <h3 style="margin-top: 0;">Story #1: Risk Mitigation</h3>
+          <p><strong>Situation:</strong> 300 lab computers needed software updates before semester</p>
+          <p><strong>Task:</strong> Ensure 100% compatibility without disruption</p>
+          <p><strong>Action:</strong> Pilot tested 20 machines 3 weeks early, identified RAM issues</p>
+          <p><strong>Result:</strong> 100% lab availability on day one, zero issues</p>
+        </div>
+        
+        <div class="callout">
+          <h3 style="margin-top: 0;">Story #2: Risk Became Issue</h3>
+          <p><strong>Situation:</strong> SCCM imaging failed on 12 of 300 computers</p>
+          <p><strong>Task:</strong> Complete all machines before classes start</p>
+          <p><strong>Action:</strong> Coordinated with student worker, escalated to IT Specialist</p>
+          <p><strong>Result:</strong> Met deadline through team coordination</p>
+        </div>
+        
+        <div class="callout success">
+          <h3 style="margin-top: 0;">Story #3: Crisis Management</h3>
+          <p><strong>Situation:</strong> Projector/Creston froze during faculty presentation</p>
+          <p><strong>Task:</strong> Restore functionality in under 5 minutes</p>
+          <p><strong>Action:</strong> Bypassed Creston, connected directly to projector</p>
+          <p><strong>Result:</strong> Zero downtime, created troubleshooting guide (15% reduction in incidents)</p>
+        </div>
+        
+        <div class="callout">
+          <h3 style="margin-top: 0;">Story #4: Process Improvement</h3>
+          <p><strong>Situation:</strong> Equipment tracking inefficient across 300+ computers</p>
+          <p><strong>Task:</strong> Reduce location time, improve response</p>
+          <p><strong>Action:</strong> Created digital tracking system with color-coding</p>
+          <p><strong>Result:</strong> Location time dropped 10-15 min to under 2 min (40% improvement)</p>
+        </div>
+        
+        <div class="callout success">
+          <h3 style="margin-top: 0;">Story #5: Stakeholder Communication</h3>
+          <p><strong>Situation:</strong> Professor frustrated about students unable to access application</p>
+          <p><strong>Task:</strong> Investigate and communicate to non-technical stakeholder</p>
+          <p><strong>Action:</strong> Called directly, explained license expiration simply, provided workaround</p>
+          <p><strong>Result:</strong> De-escalated situation, received commendation from supervisor</p>
+        </div>
+      </div>
+
+      <div id="interviews" class="tab-content">
+        <h2>🎤 Stakeholder Interviews</h2>
+        
+        <div class="callout success">
+          <h3 style="margin-top: 0;">Christina Dhoj - Program Manager, Cal State LA</h3>
+          <p><strong>Question:</strong> How do you use project management in your life?</p>
+          <p><strong>Key Insights:</strong> PM principles apply to personal life; adaptability is essential; documentation matters; work-life integration over balance</p>
+        </div>
+        
+        <div class="callout">
+          <h3 style="margin-top: 0;">Ariel Reyes - IT Consultant, Cal State LA</h3>
+          <p><strong>Question:</strong> What advice for students learning PM?</p>
+          <p><strong>Key Insights:</strong> Start small; technical + PM skills = career advantage; documentation is crucial; continuous learning; build network early</p>
+        </div>
+        
+        <div class="callout success">
+          <h3 style="margin-top: 0;">Amanda Youngman - Manager, Barnes & Noble</h3>
+          <p><strong>Question:</strong> What qualities do you look for when hiring?</p>
+          <p><strong>Key Insights:</strong> Attitude over experience; reliability matters; problem-solving initiative; communication; adaptability; customer-focused mindset</p>
+        </div>
+        
+        <h3>Common Themes</h3>
+        <ul>
+          <li>Adaptability is universal</li>
+          <li>Communication skills are critical</li>
+          <li>Attitude and initiative matter</li>
+          <li>Documentation creates value</li>
+          <li>PM principles apply everywhere</li>
+        </ul>
+      </div>
+
+      <div id="eq" class="tab-content">
+        <h2>🧠 EQ Activities</h2>
+        <div class="info-box">
+          <p><strong>Total Score:</strong> 34.9 / 38 points (91.8%)</p>
+        </div>
+        
+        <table>
+          <thead>
+            <tr><th>Activity</th><th>Score</th><th>Key Learning</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Intelligence Profile</td><td>8/8</td><td>Balanced across IQ, EQ, TQ, AQ (all 2/8)</td></tr>
+            <tr><td>Stakeholder Communication</td><td>4.9/6</td><td>Tailor content to audience level</td></tr>
+            <tr><td>BLUF Structure</td><td>6/6</td><td>Bottom Line Up Front communication</td></tr>
+            <tr><td>DISC Assessment</td><td>10/10</td><td>Steadiness (S) profile</td></tr>
+            <tr><td>Communication Styles</td><td>4/8</td><td>Adapt tone to personality types</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="closure" class="tab-content">
+        <h2>✅ Project Closure Document</h2>
+        
+        <div class="info-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-left-color: #5a67d8;">
+          <p><strong>Final Status: ✅ SUCCESSFULLY COMPLETED</strong></p>
+          <p style="margin-top: 10px;"><strong>Achievement: 160% of goal (9 apps vs 5 target)</strong></p>
+          <p><strong>Budget: $0 spent vs $465 estimated (100% under budget)</strong></p>
+          <p><strong>Timeline: On schedule (5 weeks)</strong></p>
+        </div>
+        
+        <h3>Deliverables Summary</h3>
+        <table>
+          <thead>
+            <tr><th>Deliverable</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Resume & Cover Letters</td><td>✅ Complete</td></tr>
+            <tr><td>Portfolio Website</td><td>✅ Complete (14 tabs)</td></tr>
+            <tr><td>Application Tracker</td><td>✅ Complete (9 apps)</td></tr>
+            <tr><td>LinkedIn Profile</td><td>✅ Complete</td></tr>
+            <tr><td>STAR Stories</td><td>✅ Complete (5 stories)</td></tr>
+            <tr><td>Weekly Tracking</td><td>✅ Complete (900 min)</td></tr>
+          </tbody>
+        </table>
+        
+        <h3>✅ What Went Well</h3>
+        <ul>
+          <li>Exceeded application goal by 80%</li>
+          <li>Systematic tracking created accountability</li>
+          <li>Quality materials and comprehensive portfolio</li>
+          <li>3 diverse stakeholder interviews completed</li>
+          <li>$0 spent by leveraging free tools</li>
+          <li>EQ activities: 91.8% score</li>
+          <li>Comprehensive documentation throughout</li>
+        </ul>
+        
+        <h3>⚠️ What Didn't Go Well</h3>
+        <ul>
+          <li>Missing charter elements initially</li>
+          <li>Started applications late (Week 12 vs Week 10)</li>
+          <li>Mid-semester project pivot required rework</li>
+          <li>No interview callbacks yet</li>
+          <li>Perfectionism slowed early applications</li>
+        </ul>
+        
+        <h3>🔄 What Would I Do Differently</h3>
+        <ul>
+          <li>Start applications in Week 10</li>
+          <li>Create templates upfront</li>
+          <li>Build complete charter from Week 1</li>
+          <li>Set up LinkedIn automation earlier</li>
+          <li>Schedule mock interviews earlier</li>
+          <li>Establish systematic follow-ups from start</li>
+        </ul>
+        
+        <h3>📚 Key Lessons Learned</h3>
+        <ul>
+          <li><strong>Scope Management:</strong> Scope creep is real; define boundaries early</li>
+          <li><strong>Documentation:</strong> Document as you go for accountability</li>
+          <li><strong>Iterative Approach:</strong> Weekly cycles improve quality faster</li>
+          <li><strong>Communication:</strong> Tailor to audience using EQ skills</li>
+          <li><strong>Tools:</strong> Free tools work if chosen wisely</li>
+          <li><strong>Time:</strong> Consistent blocks beat sporadic sessions</li>
+          <li><strong>PM Principles:</strong> Apply to ANY goal, not just work</li>
+          <li><strong>Quality:</strong> Targeted applications > mass submissions</li>
+        </ul>
+        
+        <h3>🚀 What's Next</h3>
+        <ul>
+          <li><strong>Immediate:</strong> Follow up on 9 applications; submit 5 more by Dec 31</li>
+          <li><strong>January 2026:</strong> Begin CompTIA A+ study; expand networking</li>
+          <li><strong>Feb-Mar 2026:</strong> Complete A+ certification</li>
+          <li><strong>Apr-Jun 2026:</strong> Target roles with June/July start dates post-graduation</li>
+        </ul>
+      </div>
+
+      <div id="experience" class="tab-content">
+        <h2>Professional Experience</h2>
+        
+        <div class="callout success">
+          <h3 style="margin-top:0;">IT Support Associate</h3>
+          <p><strong>Cal State LA, College of Engineering Computer Science & Technology</strong></p>
+          <p><strong>November 2023 - Present | Los Angeles, CA</strong></p>
+          
+          <h4 style="margin-top: 20px;">Key Achievements:</h4>
+          <ul>
+            <li>Manage inventory of 80+ devices; established updated storage system</li>
+            <li>Update and reinstall software in labs, increasing usage by 50%</li>
+            <li>Provide tech support, improving academic experience by 20% (faculty feedback)</li>
+            <li>Reduced service response times by 40% through improved procedures</li>
+            <li>Monitor IT Support desk, improving first-response efficiency by 30%</li>
+          </ul>
+          
+          <h4 style="margin-top: 20px;">Technical Skills:</h4>
+          <p>Hardware Management • Software Support (SCCM, imaging) • Help Desk Operations • Process Improvement • User Support • Windows/Mac OS • Lab Environment Configuration</p>
+        </div>
+        
+        <h3>Education</h3>
+        <div class="info-box">
+          <p><strong>Bachelor of Science in Computer Information Systems</strong></p>
+          <p>California State University, Los Angeles | Expected: June 2026</p>
+          <br>
+          <p><strong>Associate of Science in Computer Information Systems</strong></p>
+          <p>Los Angeles Trade Technical College | Graduated: June 2014</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p><strong>Luis Medina - IT Support Specialist</strong></p>
+      <p>Professional Portfolio | Job Search Project</p>
+      <p>Los Angeles, CA</p>
+      <p>Last Updated: December 9, 2025</p>
+    </div>
+  </div>
+  
+  <script>
+    function showTab(tabId) {
+      // Hide all tab contents
+      const contents = document.querySelectorAll('.tab-content');
+      contents.forEach(content => content.classList.remove('active'));
+      
+      // Remove active class from all tabs
+      const tabs = document.querySelectorAll('.nav-tab');
+      tabs.forEach(tab => tab.classList.remove('active'));
+      
+      // Show selected tab content
+      document.getElementById(tabId).classList.add('active');
+      
+      // Add active class to clicked tab
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
